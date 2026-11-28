@@ -3,7 +3,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: sans-serif;
     background-color: #F4F8FC;
@@ -87,4 +86,3 @@ main p {
     text-decoration: none;
     color: inherit;
     }
-
