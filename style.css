@@ -83,3 +83,8 @@ main p {
     }
 }
 
+.dashboard a.card {
+    text-decoration: none;
+    color: inherit;
+    }
+
